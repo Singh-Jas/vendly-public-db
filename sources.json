@@ -27,8 +27,8 @@
     },
     {
       "name" : "off",
-      "release" : "2026-12-05",
-      "sha256" : "291e12a8fd5b40eb6ddb6b417bed7b542ed241a263b58077ae0d074d7cf7b663",
+      "release" : "2026-12-28",
+      "sha256" : "33f77d185ceffefe262da22e4e1c53e991ae3a556a54f9eb2f556403c5609998",
       "url" : "https://static.openfoodfacts.org/data/en.openfoodfacts.org.products.csv.gz"
     }
   ]
